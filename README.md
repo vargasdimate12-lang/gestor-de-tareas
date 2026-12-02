@@ -25,7 +25,7 @@ gestor-tareas/
 ├── package.json
 └── README.md
 Ejecución
-Instalar dependencias:
+Instalar dependencias: 
 
 npm install
 Ejecutar el proyecto:
